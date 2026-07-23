@@ -1,0 +1,22 @@
+[project]
+name = "ai-devops-assistant"
+version = "0.1.0"
+description = "Open-source local AI DevOps assistant combining an Ollama LLM, Chroma RAG, and a read-only Kubernetes MCP server."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = {text = "MIT"}
+authors = [{name = "Pradeep CG"}]
+dependencies = [
+  "mcp[cli]>=1.27,<2",
+  "ollama>=0.5,<1",
+  "chromadb>=1.0,<2",
+  "kubernetes>=33,<35",
+  "python-dotenv>=1.0,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

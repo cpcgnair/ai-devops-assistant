@@ -1,0 +1,7 @@
+# MCP v1 is the current stable line. Keep the upper bound to avoid an automatic v2 breaking upgrade.
+mcp[cli]>=1.27,<2
+ollama>=0.5,<1
+chromadb>=1.0,<2
+kubernetes>=33,<35
+python-dotenv>=1.0,<2
+pytest>=8,<9
